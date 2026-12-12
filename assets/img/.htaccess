@@ -1,0 +1,13 @@
+# Uploaded images live here. Nothing in this folder may ever be executed:
+# if a malicious file is somehow written, this keeps it inert.
+<FilesMatch "\.(php|phtml|php3|php4|php5|php7|phps|pl|py|cgi|sh|asp|aspx)$">
+  Require all denied
+</FilesMatch>
+
+# Belt and braces for servers where mod_php picks files up by handler.
+<IfModule mod_php.c>
+  php_flag engine off
+</IfModule>
+
+Options -ExecCGI -Indexes
+AddType text/plain .php .phtml .pl .py .cgi .sh

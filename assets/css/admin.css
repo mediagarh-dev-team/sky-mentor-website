@@ -1,0 +1,330 @@
+/* ---------------------------------------------------------------------------
+   Sky Mentors Academy - admin panel styles
+
+   Deliberately separate from style.css: the public site is a marketing page
+   and the admin is a dense data tool. They share brand colours only.
+   --------------------------------------------------------------------------- */
+
+:root {
+  --navy: #003399;
+  --navy-deep: #002471;
+  --navy-ink: #0a1633;
+  --orange: #f67801;
+  --orange-ink: #b85200;   /* text-safe orange, 4.95:1 on white */
+  --line: #e3e8f2;
+  --muted: #5b6785;
+  --bg: #f5f7fb;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow-sm: 0 2px 10px rgba(0, 51, 153, .06);
+  --shadow-md: 0 14px 40px rgba(0, 51, 153, .10);
+  --topbar-h: 56px;
+  --side-w: 232px;
+}
+
+body.admin-body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--navy-ink);
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: .94rem;
+}
+
+/* --- top bar -------------------------------------------------------------- */
+.admin-topbar {
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: var(--topbar-h);
+  z-index: 1030;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  padding: 0 1rem;
+  background: var(--navy-deep);
+  color: #fff;
+}
+.admin-brand {
+  font-weight: 800;
+  letter-spacing: -.01em;
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.02rem;
+}
+.admin-brand span { color: var(--orange); }
+.admin-viewsite {
+  color: rgba(255, 255, 255, .85);
+  text-decoration: none;
+  font-size: .85rem;
+}
+.admin-viewsite:hover { color: #fff; text-decoration: underline; }
+
+/* --- shell ---------------------------------------------------------------- */
+.admin-shell { padding-top: var(--topbar-h); }
+
+.admin-side {
+  position: fixed;
+  top: var(--topbar-h);
+  bottom: 0;
+  left: 0;
+  width: var(--side-w);
+  background: #fff;
+  border-right: 1px solid var(--line);
+  overflow-y: auto;
+}
+.admin-nav { list-style: none; margin: 0; padding: .75rem 0; }
+.admin-nav a {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  padding: .62rem 1.1rem;
+  color: var(--navy-ink);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: .9rem;
+  border-left: 3px solid transparent;
+}
+.admin-nav a:hover { background: #f2f5fc; color: var(--navy); }
+.admin-nav a.active {
+  background: #eef3ff;
+  color: var(--navy);
+  border-left-color: var(--orange);
+}
+
+.admin-main {
+  margin-left: var(--side-w);
+  padding: 1.4rem 1.5rem 3rem;
+  min-height: calc(100vh - var(--topbar-h));
+}
+
+/* the sidebar becomes an offcanvas below lg, so the main area goes full width */
+@media (max-width: 991.98px) {
+  .admin-side { position: static; width: auto; border-right: 0; }
+  .admin-main { margin-left: 0; padding: 1rem; }
+}
+
+/* --- page heading --------------------------------------------------------- */
+.page-title {
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: -.02em;
+  margin: 0 0 .25rem;
+}
+.page-sub { color: var(--muted); font-size: .88rem; margin-bottom: 1.1rem; }
+
+/* --- cards and tables ----------------------------------------------------- */
+.card-panel {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+.card-panel + .card-panel { margin-top: 1.1rem; }
+.card-panel .card-panel-head {
+  padding: .85rem 1.1rem;
+  border-bottom: 1px solid var(--line);
+  font-weight: 700;
+}
+.card-panel .card-panel-body { padding: 1.1rem; }
+
+.table-admin { margin: 0; }
+.table-admin th {
+  font-size: .74rem;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--muted);
+  font-weight: 700;
+  border-bottom: 1px solid var(--line);
+  white-space: nowrap;
+}
+.table-admin td { vertical-align: middle; border-bottom: 1px solid #eef1f7; }
+.table-admin tr:last-child td { border-bottom: 0; }
+/* a lead nobody has actioned yet is tinted so it stands out in the list */
+.table-admin tr.is-new td { background: #fffaf2; }
+
+/* --- stat tiles ----------------------------------------------------------- */
+.stat-tile {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+  box-shadow: var(--shadow-sm);
+  height: 100%;
+}
+.stat-tile .stat-label {
+  font-size: .72rem;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--muted);
+  font-weight: 700;
+}
+.stat-tile .stat-value {
+  font-size: 1.85rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-top: .2rem;
+  letter-spacing: -.02em;
+}
+.stat-tile.is-alert { border-color: #ffd9b0; background: #fffaf2; }
+.stat-tile.is-alert .stat-value { color: var(--orange-ink); }
+
+/* --- status pills --------------------------------------------------------- */
+.pill {
+  display: inline-block;
+  padding: .2rem .6rem;
+  border-radius: 999px;
+  font-size: .72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  white-space: nowrap;
+}
+.pill-new       { background: #ffe9d1; color: #8a4200; }
+.pill-contacted { background: #dce7ff; color: #1c3f96; }
+.pill-converted { background: #d8f5e3; color: #14663a; }
+.pill-closed    { background: #eceff5; color: #55607a; }
+.pill-draft     { background: #eceff5; color: #55607a; }
+.pill-published { background: #d8f5e3; color: #14663a; }
+
+/* --- forms ---------------------------------------------------------------- */
+.form-label { font-weight: 600; font-size: .85rem; margin-bottom: .3rem; }
+.form-hint { font-size: .78rem; color: var(--muted); margin-top: .25rem; }
+.form-control, .form-select { font-size: .9rem; }
+.form-control:focus, .form-select:focus {
+  border-color: #9db4ee;
+  box-shadow: 0 0 0 .2rem rgba(0, 51, 153, .12);
+}
+/* the body editor needs room to work in */
+textarea.editor-area { min-height: 420px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .84rem; line-height: 1.6; }
+textarea.code-area { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .82rem; }
+
+/* character counters turn amber then red as a field runs past its SEO limit */
+.count-ok   { color: var(--muted); }
+.count-warn { color: #b06a00; font-weight: 600; }
+.count-over { color: #c4321f; font-weight: 700; }
+
+/* --- buttons -------------------------------------------------------------- */
+.btn-brand {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #fff;
+  font-weight: 600;
+}
+.btn-brand:hover, .btn-brand:focus { background: var(--navy-deep); border-color: var(--navy-deep); color: #fff; }
+
+/* --- login ---------------------------------------------------------------- */
+.login-wrap {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  background: linear-gradient(160deg, #002471 0%, #003399 55%, #0a1633 100%);
+}
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+  padding: 1.9rem;
+}
+.login-card h1 { font-size: 1.25rem; font-weight: 800; margin-bottom: .2rem; }
+.login-card .login-sub { color: var(--muted); font-size: .86rem; margin-bottom: 1.3rem; }
+
+/* --- media grid ----------------------------------------------------------- */
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: .85rem;
+}
+.media-item {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: #fff;
+}
+.media-item img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  background: #eef1f7;
+}
+.media-item .media-meta { padding: .5rem .6rem; font-size: .72rem; color: var(--muted); word-break: break-all; }
+
+/* Clickable variant used by the "insert image" modal's library tab. */
+.image-pick-item { cursor: pointer; transition: border-color .15s, box-shadow .15s; }
+.image-pick-item:hover { border-color: var(--navy); }
+.image-pick-item.is-selected { border-color: var(--orange); box-shadow: 0 0 0 2px rgba(246, 120, 1, .25); }
+
+/* --- article editor: floating selection toolbar (WordPress-style) --------- */
+.editor-float-toolbar {
+  position: absolute;
+  z-index: 1080;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  background: var(--navy-ink);
+  border-radius: 8px;
+  padding: 4px;
+  box-shadow: var(--shadow-md);
+}
+.editor-float-toolbar::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -5px;
+  width: 10px;
+  height: 10px;
+  background: var(--navy-ink);
+  transform: translateX(-50%) rotate(45deg);
+  z-index: -1;
+}
+.editor-float-toolbar button {
+  border: 0;
+  background: transparent;
+  color: #fff;
+  min-width: 30px;
+  height: 30px;
+  border-radius: 5px;
+  font-size: .82rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.editor-float-toolbar button:hover { background: rgba(255, 255, 255, .15); }
+.editor-float-toolbar button.is-active { background: var(--orange); color: #fff; }
+.editor-float-sep { width: 1px; height: 18px; background: rgba(255, 255, 255, .25); margin: 0 2px; }
+
+/* --- article editor: inline "+" add-image handle --------------------------
+   Follows the caret so an image can be dropped in anywhere in a long article
+   without scrolling back up to the fixed toolbar. */
+.editor-add-handle {
+  position: absolute;
+  z-index: 1070;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1.5px solid var(--line);
+  background: #fff;
+  color: var(--navy);
+  font-size: 1.1rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(10, 22, 51, .12);
+  transition: background .15s, border-color .15s, transform .15s;
+}
+.editor-add-handle:hover { background: var(--navy); border-color: var(--navy); color: #fff; transform: scale(1.08); }
+
+/* --- misc ----------------------------------------------------------------- */
+.empty-state { text-align: center; padding: 2.5rem 1rem; color: var(--muted); }
+.empty-state h3 { font-size: 1.05rem; font-weight: 700; color: var(--navy-ink); }
+a.row-link { color: var(--navy); font-weight: 600; text-decoration: none; }
+a.row-link:hover { text-decoration: underline; }
+.text-muted-sm { font-size: .8rem; color: var(--muted); }
+
+@media print {
+  .admin-topbar, .admin-side, .no-print { display: none !important; }
+  .admin-main { margin: 0; padding: 0; }
+}

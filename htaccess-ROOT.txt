@@ -1,0 +1,130 @@
+# ---------------------------------------------------------------------------
+# Sky Mentors Academy - Apache configuration
+#
+# Written for the site living at the domain root (public_html), which is how
+# Hostinger will serve it.
+# ---------------------------------------------------------------------------
+
+Options -Indexes
+DirectoryIndex index.php index.html
+
+# ---------------------------------------------------------------------------
+# Protect sensitive files
+#
+# env.php holds the database password. Even though it sits outside the web
+# path in most setups, deny it explicitly in case PHP is ever disabled.
+# ---------------------------------------------------------------------------
+<FilesMatch "^(env|env\.example)\.php$">
+  Require all denied
+</FilesMatch>
+
+<FilesMatch "\.(sql|log|md|ini|bak|old|sh)$">
+  Require all denied
+</FilesMatch>
+
+# The SQL folder holds the schema and the migration script: never public.
+RedirectMatch 404 ^/sql(/|$)
+
+# Payment screenshots carry the payer's name and UPI id. Admins view them
+# through admin/payment-file.php only.
+RedirectMatch 404 ^/uploads/payments(/|$)
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # ------------------------------------------------------------------------
+  # Force HTTPS on the live domain. Skipped on localhost so XAMPP still works.
+  # ------------------------------------------------------------------------
+  RewriteCond %{HTTPS} off
+  RewriteCond %{HTTP_HOST} !^localhost [NC]
+  RewriteCond %{HTTP_HOST} !^127\.0\.0\.1 [NC]
+  RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+
+  # ------------------------------------------------------------------------
+  # Collapse repeated slashes: /////blog//x/ -> /blog/x/ in one 301.
+  # Apache serves the same page at any number of slashes, so without this
+  # every typo or bad external link becomes a duplicate URL in Google.
+  # THE_REQUEST is the raw request line, so it still shows the slashes the
+  # visitor sent; $1 is the path Apache has already merged.
+  # ------------------------------------------------------------------------
+  RewriteCond %{THE_REQUEST} ^[A-Z]+\s[^?\s]*//
+  RewriteRule ^(.*)$ /$1 [R=301,L,NE]
+
+  # ------------------------------------------------------------------------
+  # The sitemap is generated from the database so new posts appear in it
+  # automatically. Search engines still request /sitemap.xml.
+  # ------------------------------------------------------------------------
+  RewriteRule ^sitemap\.xml$ sitemap.php [L]
+
+  # ------------------------------------------------------------------------
+  # Blog articles: /blog/<slug>/ is served by blog/post.php
+  #
+  # The listing itself (/blog/ and /blog/index.php) is left alone, as is any
+  # request that maps to a real file or directory. That means the original
+  # hand-built folders keep working until they are removed.
+  # ------------------------------------------------------------------------
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^blog/([a-z0-9-]+)/?$ blog/post.php?slug=$1 [L,QSA]
+
+  # ------------------------------------------------------------------------
+  # Add the trailing slash the canonical URLs use, so /blog/x and /blog/x/
+  # do not become two indexable addresses.
+  # ------------------------------------------------------------------------
+  # Skip real files and directories, and anything that already ends in a slash
+  # or looks like a file extension. Redirecting to a relative target keeps this
+  # correct whether the site is at the domain root or in a subfolder.
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_URI} !(/$|\.[a-zA-Z0-9]{2,5}$)
+  RewriteRule ^(.*)$ $1/ [R=301,L]
+</IfModule>
+
+# ---------------------------------------------------------------------------
+# Custom error page
+# ---------------------------------------------------------------------------
+ErrorDocument 404 /404.php
+
+# ---------------------------------------------------------------------------
+# Compression
+# ---------------------------------------------------------------------------
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css
+  AddOutputFilterByType DEFLATE application/javascript application/x-javascript
+  AddOutputFilterByType DEFLATE application/json application/xml
+  AddOutputFilterByType DEFLATE image/svg+xml
+</IfModule>
+
+# ---------------------------------------------------------------------------
+# Browser caching. Long for fingerprint-free static assets, short for HTML so
+# an edited post appears straight away.
+# ---------------------------------------------------------------------------
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg              "access plus 6 months"
+  ExpiresByType image/png               "access plus 6 months"
+  ExpiresByType image/webp              "access plus 6 months"
+  ExpiresByType image/avif              "access plus 6 months"
+  ExpiresByType image/svg+xml           "access plus 6 months"
+  ExpiresByType video/mp4               "access plus 6 months"
+  ExpiresByType text/css                "access plus 1 month"
+  ExpiresByType application/javascript  "access plus 1 month"
+  ExpiresByType text/html               "access plus 0 seconds"
+</IfModule>
+
+# ---------------------------------------------------------------------------
+# Security headers
+# ---------------------------------------------------------------------------
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+  # Uploaded images must never be executed or sniffed as something else
+  <FilesMatch "\.(jpg|jpeg|png|gif|webp|avif)$">
+    Header set Content-Disposition "inline"
+  </FilesMatch>
+</IfModule>
+
+# Note: blocking PHP execution inside the uploads folder is handled by
+# assets/img/.htaccess, because <Directory> is not valid in a .htaccess file.

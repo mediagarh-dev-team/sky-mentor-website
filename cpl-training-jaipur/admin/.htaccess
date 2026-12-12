@@ -1,0 +1,18 @@
+# Keep config.php out of the browser. It holds the database password.
+<FilesMatch "^(config\.php|schema\.sql|.*\.md|.*\.log)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+# No directory listing
+Options -Indexes
+
+# Keep the admin out of search results
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex, nofollow"
+</IfModule>

@@ -1,0 +1,19 @@
+If blog URLs return 404 after uploading, the .htaccess files did not extract.
+
+cPanel's extractor sometimes skips files whose name starts with a dot.
+
+FIX (File Manager -> Settings -> tick "Show Hidden Files (dotfiles)"):
+
+  1. Check whether public_html/.htaccess exists.
+     If it does NOT:
+       - rename  htaccess-ROOT.txt  ->  .htaccess
+
+  2. Check whether public_html/assets/img/.htaccess exists.
+     If it does NOT:
+       - move    htaccess-ASSETS-IMG.txt  into  assets/img/
+       - rename it to  .htaccess
+
+  3. Reload /blog/ and open any article.
+
+Once both .htaccess files are confirmed in place, delete these three helper
+files: htaccess-ROOT.txt, htaccess-ASSETS-IMG.txt and this readme.
