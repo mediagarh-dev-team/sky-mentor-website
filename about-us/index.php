@@ -203,7 +203,7 @@
       <div class="col-lg-6">
         <article class="bio-card">
           <div class="bio-img">
-            <img src="<?= asset('img/mentor-siddharth.png') ?>"
+            <img src="<?= asset('img/mentor-siddharth.webp') ?>"
                  alt="Senior Commander Siddharth Sharma briefing cadets"
                  width="800" height="500" loading="lazy" decoding="async">
           </div>
@@ -226,7 +226,7 @@
       <div class="col-lg-6">
         <article class="bio-card">
           <div class="bio-img">
-            <img src="<?= asset('img/mentor-chhavi.png') ?>"
+            <img src="<?= asset('img/mentor-chhavi.webp') ?>"
                  alt="Major Chhavi Sharma, Founder &amp; Leadership Mentor, in Indian Army uniform"
                  width="520" height="650" loading="lazy" decoding="async">
           </div>
