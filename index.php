@@ -1392,7 +1392,7 @@ try {
 
             <div class="mentor-photo-frame">
 
-              <img src="<?= asset('img/mentor-siddharth.png') ?>" alt="Senior Commander Siddharth Sharma" loading="lazy" decoding="async">
+              <img src="<?= asset('img/mentor-siddharth.webp') ?>" alt="Senior Commander Siddharth Sharma" loading="lazy" decoding="async">
 
             </div>
 
@@ -1430,7 +1430,7 @@ try {
 
             <div class="mentor-photo-frame">
 
-              <img src="<?= asset('img/mentor-chhavi.png') ?>" alt="Major Chhavi Sharma, Founder of Sky Mentors Academy" loading="lazy" decoding="async">
+              <img src="<?= asset('img/mentor-chhavi.webp') ?>" alt="Major Chhavi Sharma, Founder of Sky Mentors Academy" loading="lazy" decoding="async">
 
             </div>
 
