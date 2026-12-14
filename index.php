@@ -1554,7 +1554,7 @@ try {
 
               <figure class="jframe" data-i="5">
 
-                <img src="<?= asset('img/sky-roadmap-06-written-exams.jpg') ?>" alt="Step 6 of the pilot roadmap: DGCA written exams" width="1920" height="800" loading="lazy" decoding="async">
+                <img src="<?= asset('img/sky-roadmap-06-written-exams.webp') ?>" alt="Step 6 of the pilot roadmap: DGCA written exams" width="1920" height="800" loading="lazy" decoding="async">
 
                 <figcaption><span class="jframe-n">Step 6</span>Written exams</figcaption>
 
@@ -1562,7 +1562,7 @@ try {
 
               <figure class="jframe" data-i="6">
 
-                <img src="<?= asset('img/sky-roadmap-07-class-1-clearance.jpg') ?>" alt="Step 7 of the pilot roadmap: Class 1 medical clearance" width="1920" height="800" loading="lazy" decoding="async">
+                <img src="<?= asset('img/sky-roadmap-07-class-1-clearance.webp') ?>" alt="Step 7 of the pilot roadmap: Class 1 medical clearance" width="1920" height="800" loading="lazy" decoding="async">
 
                 <figcaption><span class="jframe-n">Step 7</span>Class 1 clearance</figcaption>
 
@@ -1570,7 +1570,7 @@ try {
 
               <figure class="jframe" data-i="7">
 
-                <img src="<?= asset('img/sky-roadmap-08-choosing-your-runway.jpg') ?>" alt="Step 8 of the pilot roadmap: Choosing your flying school" width="1920" height="800" loading="lazy" decoding="async">
+                <img src="<?= asset('img/sky-roadmap-08-choosing-your-runway.webp') ?>" alt="Step 8 of the pilot roadmap: Choosing your flying school" width="1920" height="800" loading="lazy" decoding="async">
 
                 <figcaption><span class="jframe-n">Step 8</span>Choosing your runway</figcaption>
 
@@ -1578,7 +1578,7 @@ try {
 
               <figure class="jframe" data-i="8">
 
-                <img src="<?= asset('img/sky-roadmap-09-200-hours-flying.jpg') ?>" alt="Step 9 of the pilot roadmap: 200 hours of flying" width="1920" height="800" loading="lazy" decoding="async">
+                <img src="<?= asset('img/sky-roadmap-09-200-hours-flying.webp') ?>" alt="Step 9 of the pilot roadmap: 200 hours of flying" width="1920" height="800" loading="lazy" decoding="async">
 
                 <figcaption><span class="jframe-n">Step 9</span>200 hours of flying</figcaption>
 
@@ -1586,7 +1586,7 @@ try {
 
               <figure class="jframe" data-i="9">
 
-                <img src="<?= asset('img/sky-roadmap-10-check-ride.jpg') ?>" alt="Step 10 of the pilot roadmap: Skill test and check ride" width="1920" height="800" loading="lazy" decoding="async">
+                <img src="<?= asset('img/sky-roadmap-10-check-ride.webp') ?>" alt="Step 10 of the pilot roadmap: Skill test and check ride" width="1920" height="800" loading="lazy" decoding="async">
 
                 <figcaption><span class="jframe-n">Step 10</span>The check ride</figcaption>
 
@@ -1594,7 +1594,7 @@ try {
 
               <figure class="jframe" data-i="10">
 
-                <img src="<?= asset('img/sky-roadmap-11-licence-in-hand.jpg') ?>" alt="Step 11 of the pilot roadmap: Pilot licence in hand" width="1920" height="800" loading="lazy" decoding="async">
+                <img src="<?= asset('img/sky-roadmap-11-licence-in-hand.webp') ?>" alt="Step 11 of the pilot roadmap: Pilot licence in hand" width="1920" height="800" loading="lazy" decoding="async">
 
                 <figcaption><span class="jframe-n">Step 11</span>Licence in hand</figcaption>
 
@@ -1602,7 +1602,7 @@ try {
 
               <figure class="jframe" data-i="11">
 
-                <img src="<?= asset('img/sky-roadmap-12-type-rating.jpg') ?>" alt="Step 12 of the pilot roadmap: Type rating" width="1920" height="800" loading="lazy" decoding="async">
+                <img src="<?= asset('img/sky-roadmap-12-type-rating.webp') ?>" alt="Step 12 of the pilot roadmap: Type rating" width="1920" height="800" loading="lazy" decoding="async">
 
                 <figcaption><span class="jframe-n">Step 12</span>Type rating</figcaption>
 
@@ -1610,7 +1610,7 @@ try {
 
               <figure class="jframe" data-i="12">
 
-                <img src="<?= asset('img/sky-roadmap-13-airline-selection.jpg') ?>" alt="Step 13 of the pilot roadmap: Airline selection" width="1920" height="800" loading="lazy" decoding="async">
+                <img src="<?= asset('img/sky-roadmap-13-airline-selection.webp') ?>" alt="Step 13 of the pilot roadmap: Airline selection" width="1920" height="800" loading="lazy" decoding="async">
 
                 <figcaption><span class="jframe-n">Step 13</span>Airline selection</figcaption>
 
@@ -1618,7 +1618,7 @@ try {
 
               <figure class="jframe" data-i="13">
 
-                <img src="<?= asset('img/sky-roadmap-14-right-seat.jpg') ?>" alt="Step 14 of the pilot roadmap: Taking the right seat as a first officer" width="1920" height="800" loading="lazy" decoding="async">
+                <img src="<?= asset('img/sky-roadmap-14-right-seat.webp') ?>" alt="Step 14 of the pilot roadmap: Taking the right seat as a first officer" width="1920" height="800" loading="lazy" decoding="async">
 
                 <figcaption><span class="jframe-n">Step 14</span>The right seat</figcaption>
 
