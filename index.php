@@ -880,7 +880,7 @@ try {
 
                 <div class="prog-panel-img">
 
-                  <img src="<?= asset('img/sky-prog-dgca-ground-training.jpg') ?>" alt="Mentor-led DGCA ground training briefing" width="1920" height="800" loading="lazy" decoding="async">
+                  <img src="<?= asset('img/sky-prog-dgca-ground-training.webp') ?>" alt="Mentor-led DGCA ground training briefing" width="1920" height="800" loading="lazy" decoding="async">
 
                 </div>
 
@@ -940,7 +940,7 @@ try {
 
                 <div class="prog-panel-img">
 
-                  <img src="<?= asset('img/sky-prog-cadet-pilot-program.jpg') ?>" alt="Airline crew walking to the aircraft before departure" width="1920" height="800" loading="lazy" decoding="async">
+                  <img src="<?= asset('img/sky-prog-cadet-pilot-program.webp') ?>" alt="Airline crew walking to the aircraft before departure" width="1920" height="800" loading="lazy" decoding="async">
 
                 </div>
 
@@ -1000,7 +1000,7 @@ try {
 
                 <div class="prog-panel-img">
 
-                  <img src="<?= asset('img/sky-prog-flight-training-guidance.jpg') ?>" alt="Pilot in uniform at the airport before a training flight" width="1920" height="800" loading="lazy" decoding="async">
+                  <img src="<?= asset('img/sky-prog-flight-training-guidance.webp') ?>" alt="Pilot in uniform at the airport before a training flight" width="1920" height="800" loading="lazy" decoding="async">
 
                 </div>
 
@@ -1060,7 +1060,7 @@ try {
 
                 <div class="prog-panel-img">
 
-                  <img src="<?= asset('img/sky-prog-airline-prep.jpg') ?>" alt="Airline preparation briefing covering CRM and human factors" width="1920" height="800" loading="lazy" decoding="async">
+                  <img src="<?= asset('img/sky-prog-airline-prep.webp') ?>" alt="Airline preparation briefing covering CRM and human factors" width="1920" height="800" loading="lazy" decoding="async">
 
                 </div>
 
@@ -1120,7 +1120,7 @@ try {
 
                 <div class="prog-panel-img">
 
-                  <img src="<?= asset('img/sky-prog-type-rating.jpg') ?>" alt="Flight deck during type rating scenario training" width="1920" height="800" loading="lazy" decoding="async">
+                  <img src="<?= asset('img/sky-prog-type-rating.webp') ?>" alt="Flight deck during type rating scenario training" width="1920" height="800" loading="lazy" decoding="async">
 
                 </div>
 
