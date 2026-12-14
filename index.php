@@ -1960,7 +1960,7 @@ try {
 
       <div class="ct-media" aria-hidden="true">
 
-        <img src="<?= asset('img/sky-career-teaser-banner.jpg') ?>" alt="Career as a pilot in India: explore the career path" width="1920" height="800" loading="lazy" decoding="async">
+        <img src="<?= asset('img/sky-career-teaser-banner.webp') ?>" alt="Career as a pilot in India: explore the career path" width="1920" height="800" loading="lazy" decoding="async">
 
       </div>
 
