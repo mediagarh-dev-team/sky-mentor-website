@@ -1216,7 +1216,7 @@ try {
 
           <div class="hacc-panel is-open" role="button" tabindex="0" aria-expanded="true">
 
-            <img src="<?= asset('img/sky-why-concept-first-learning.jpg') ?>" alt="sky why concept first learning" width="1200" height="800" loading="lazy" decoding="async">
+            <img src="<?= asset('img/sky-why-concept-first-learning.webp') ?>" alt="sky why concept first learning" width="1200" height="800" loading="lazy" decoding="async">
 
             <span class="hacc-label">Concept-first learning</span>
 
@@ -1234,7 +1234,7 @@ try {
 
           <div class="hacc-panel" role="button" tabindex="0" aria-expanded="false">
 
-            <img src="<?= asset('img/Integrated-Smart-Simulator-Training.jpg') ?>" alt="Integrated smart simulator training for pilot cadets" width="1200" height="800" loading="lazy" decoding="async">
+            <img src="<?= asset('img/Integrated-Smart-Simulator-Training.webp') ?>" alt="Integrated smart simulator training for pilot cadets" width="1200" height="800" loading="lazy" decoding="async">
 
             <span class="hacc-label">Simulator-integrated training</span>
 
@@ -1252,7 +1252,7 @@ try {
 
           <div class="hacc-panel" role="button" tabindex="0" aria-expanded="false">
 
-            <img src="<?= asset('img/sky-why-direct-pilot-mentorship.jpg') ?>" alt="Direct mentorship from an airline pilot at Sky Mentors Academy" width="1200" height="800" loading="lazy" decoding="async">
+            <img src="<?= asset('img/sky-why-direct-pilot-mentorship.webp') ?>" alt="Direct mentorship from an airline pilot at Sky Mentors Academy" width="1200" height="800" loading="lazy" decoding="async">
 
             <span class="hacc-label">Direct pilot mentorship</span>
 
@@ -1270,7 +1270,7 @@ try {
 
           <div class="hacc-panel" role="button" tabindex="0" aria-expanded="false">
 
-            <img src="<?= asset('img/Personality-Enhancement.jpg') ?>" alt="Personality enhancement programme for aspiring pilots" width="1200" height="800" loading="lazy" decoding="async">
+            <img src="<?= asset('img/Personality-Enhancement.webp') ?>" alt="Personality enhancement programme for aspiring pilots" width="1200" height="800" loading="lazy" decoding="async">
 
             <span class="hacc-label">Airline behaviour and readiness</span>
 
@@ -1288,7 +1288,7 @@ try {
 
           <div class="hacc-panel" role="button" tabindex="0" aria-expanded="false">
 
-            <img src="<?= asset('img/Exam-Oriented-Structure.jpg') ?>" alt="Exam-oriented structure of DGCA ground classes" width="1200" height="800" loading="lazy" decoding="async">
+            <img src="<?= asset('img/Exam-Oriented-Structure.webp') ?>" alt="Exam-oriented structure of DGCA ground classes" width="1200" height="800" loading="lazy" decoding="async">
 
             <span class="hacc-label">DGCA precision prep</span>
 
@@ -1306,7 +1306,7 @@ try {
 
           <div class="hacc-panel" role="button" tabindex="0" aria-expanded="false">
 
-            <img src="<?= asset('img/Safety-First-Mindset.jpg') ?>" alt="Safety-first mindset training for aspiring pilots" width="1200" height="800" loading="lazy" decoding="async">
+            <img src="<?= asset('img/Safety-First-Mindset.webp') ?>" alt="Safety-first mindset training for aspiring pilots" width="1200" height="800" loading="lazy" decoding="async">
 
             <span class="hacc-label">Safety as a habit</span>
 
@@ -1324,7 +1324,7 @@ try {
 
           <div class="hacc-panel" role="button" tabindex="0" aria-expanded="false">
 
-            <img src="<?= asset('img/sky-why-train-the-trainer.jpg') ?>" alt="Train the Trainer programme for Sky Mentors Academy instructors" width="1200" height="800" loading="lazy" decoding="async">
+            <img src="<?= asset('img/sky-why-train-the-trainer.webp') ?>" alt="Train the Trainer programme for Sky Mentors Academy instructors" width="1200" height="800" loading="lazy" decoding="async">
 
             <span class="hacc-label">Train the trainer</span>
 
