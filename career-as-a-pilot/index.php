@@ -17,7 +17,7 @@
 <meta property="og:url" content="https://skymentorsacademy.com/career-as-a-pilot/">
 <meta property="og:image" content="https://skymentorsacademy.com/assets/img/7915.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="<?= asset('img/fevi-270x270.jpg') ?>" sizes="any">
+<link rel="icon" href="<?= asset('img/favicon.ico') ?>" sizes="any">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -225,37 +225,37 @@
     <div class="row g-4">
       <div class="col-md-6 col-lg-4">
         <article class="career-card">
-          <img src="<?= asset('img/Strong-Earning-Potential.jpg') ?>" alt="Strong earning potential" width="1920" height="800" loading="lazy" decoding="async">
+          <img src="<?= asset('img/Strong-Earning-Potential.webp') ?>" alt="Strong earning potential" width="1920" height="800" loading="lazy" decoding="async">
           <div><h3>Strong earning potential</h3><p>Pilots follow structured pay scales with significant growth across experience and fleet upgrades, with senior captains earning some of the most competitive salaries in the industry.</p></div>
         </article>
       </div>
       <div class="col-md-6 col-lg-4">
         <article class="career-card">
-          <img src="<?= asset('img/sky-career-high-demand-for-pilots.jpg') ?>" class="wide-crop" alt="High demand for pilots" width="1920" height="800" loading="lazy" decoding="async">
+          <img src="<?= asset('img/sky-career-high-demand-for-pilots.webp') ?>" class="wide-crop" alt="High demand for pilots" width="1920" height="800" loading="lazy" decoding="async">
           <div><h3>High demand for pilots</h3><p>With rapid airline expansion and growing fleets, India requires a steady pipeline of trained pilots, making this the right time to enter the profession.</p></div>
         </article>
       </div>
       <div class="col-md-6 col-lg-4">
         <article class="career-card">
-          <img src="<?= asset('img/Global-Exposure-Travel.jpg') ?>" alt="Global exposure and travel" width="1920" height="800" loading="lazy" decoding="async">
+          <img src="<?= asset('img/Global-Exposure-Travel.webp') ?>" alt="Global exposure and travel" width="1920" height="800" loading="lazy" decoding="async">
           <div><h3>Global exposure and travel</h3><p>A career that combines profession with exploration, flying across cities, countries and cultures as part of your everyday work.</p></div>
         </article>
       </div>
       <div class="col-md-6 col-lg-4">
         <article class="career-card">
-          <img src="<?= asset('img/Career-Stability-Growth.jpg') ?>" alt="Career stability and growth" width="1920" height="800" loading="lazy" decoding="async">
+          <img src="<?= asset('img/Career-Stability-Growth.webp') ?>" alt="Career stability and growth" width="1920" height="800" loading="lazy" decoding="async">
           <div><h3>Career stability and growth</h3><p>Opportunities extend across airlines, charter operations and training organisations, offering long-term progression in a continuously expanding aviation sector.</p></div>
         </article>
       </div>
       <div class="col-md-6 col-lg-4">
         <article class="career-card">
-          <img src="<?= asset('img/Work-Life-Balance.jpg') ?>" alt="Work-life balance and lifestyle" width="1920" height="800" loading="lazy" decoding="async">
+          <img src="<?= asset('img/Work-Life-Balance.webp') ?>" alt="Work-life balance and lifestyle" width="1920" height="800" loading="lazy" decoding="async">
           <div><h3>Work-life balance and lifestyle</h3><p>Structured rosters, defined rest periods and travel privileges for family create a balanced and rewarding professional lifestyle.</p></div>
         </article>
       </div>
       <div class="col-md-6 col-lg-4">
         <article class="career-card">
-          <img src="<?= asset('img/Reputed-Career.jpg') ?>" alt="A reputed career" width="1920" height="800" loading="lazy" decoding="async">
+          <img src="<?= asset('img/Reputed-Career.webp') ?>" alt="A reputed career" width="1920" height="800" loading="lazy" decoding="async">
           <div><h3>A reputed career</h3><p>Flying demands discipline, decision-making and leadership, earning pilots a high level of trust, responsibility and respect.</p></div>
         </article>
       </div>

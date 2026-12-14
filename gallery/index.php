@@ -16,7 +16,7 @@
 <meta property="og:url" content="https://skymentorsacademy.com/gallery/">
 <meta property="og:image" content="https://skymentorsacademy.com/assets/img/2254.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="<?= asset('img/fevi-270x270.jpg') ?>" sizes="any">
+<link rel="icon" href="<?= asset('img/favicon.ico') ?>" sizes="any">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -159,7 +159,7 @@
           <img src="<?= asset('img/campus-corridor-pilot-dream-wall.webp') ?>" alt="Corridor wall art at Sky Mentors Academy" width="765" height="1020" loading="lazy" decoding="async">
         </figure>
         <figure class="gal-item" data-cat="Mentorship">
-          <img src="<?= asset('img/mentor-siddharth.png') ?>" alt="Senior Commander Siddharth Sharma, Chief Mentor" width="1200" height="800" loading="lazy" decoding="async">
+          <img src="<?= asset('img/mentor-siddharth.webp') ?>" alt="Senior Commander Siddharth Sharma, Chief Mentor" width="1200" height="800" loading="lazy" decoding="async">
         </figure>
         <figure class="gal-item gal-tall" data-cat="Campus">
           <img src="<?= asset('img/campus-lounge-wide.webp') ?>" alt="The academy lounge, viewed from the entrance" width="765" height="1020" loading="lazy" decoding="async">

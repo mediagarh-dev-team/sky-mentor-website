@@ -40,7 +40,7 @@
 
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" href="<?= asset('img/fevi-270x270.jpg') ?>" sizes="any">
+  <link rel="icon" href="<?= asset('img/favicon.ico') ?>" sizes="any">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
 
@@ -408,7 +408,7 @@
 
             <div class="media-frame ratio-4x3" style="aspect-ratio:16/10">
 
-              <img src="<?= asset('img/sky-hero-cadet-pilot-preparation-india.jpg') ?>" alt="Cadet candidate in a mock ADAPT-style psychometric interview" width="1920" height="800" fetchpriority="high" decoding="async">
+              <img src="<?= asset('img/sky-hero-cadet-pilot-preparation-india.webp') ?>" alt="Cadet candidate in a mock ADAPT-style psychometric interview" width="1920" height="800" fetchpriority="high" decoding="async">
 
             </div>
 
@@ -2018,7 +2018,7 @@
 
                 <div class="mentor-avatar-frame">
 
-                  <img src="<?= asset('img/mentor-siddharth.png') ?>" alt="Senior Commander Siddharth Sharma" loading="lazy">
+                  <img src="<?= asset('img/mentor-siddharth.webp') ?>" alt="Senior Commander Siddharth Sharma" loading="lazy">
 
                 </div>
 
@@ -2056,7 +2056,7 @@
 
                 <div class="mentor-avatar-frame">
 
-                  <img src="<?= asset('img/mentor-chhavi.png') ?>" alt="Major Chhavi Sharma" loading="lazy">
+                  <img src="<?= asset('img/mentor-chhavi.webp') ?>" alt="Major Chhavi Sharma" loading="lazy">
 
                 </div>
 

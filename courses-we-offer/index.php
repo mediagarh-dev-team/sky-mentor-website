@@ -17,7 +17,7 @@
 <meta property="og:url" content="https://skymentorsacademy.com/courses-we-offer/">
 <meta property="og:image" content="https://skymentorsacademy.com/assets/img/7915.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="<?= asset('img/fevi-270x270.jpg') ?>" sizes="any">
+<link rel="icon" href="<?= asset('img/favicon.ico') ?>" sizes="any">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -68,7 +68,7 @@
           <div class="row g-0 align-items-stretch">
             <div class="col-lg-6">
               <div class="course-img">
-                <img src="<?= asset('img/sky-courses-dgca-ground-training.jpg') ?>" alt="Mentor-led DGCA ground training briefing" width="1920" height="800" loading="lazy" decoding="async">
+                <img src="<?= asset('img/sky-courses-dgca-ground-training.webp') ?>" alt="Mentor-led DGCA ground training briefing" width="1920" height="800" loading="lazy" decoding="async">
               </div>
             </div>
             <div class="col-lg-6">
@@ -96,7 +96,7 @@
           <div class="row g-0 align-items-stretch">
             <div class="col-lg-6 order-lg-2">
               <div class="course-img">
-                <img src="<?= asset('img/sky-courses-cadet-pilot-program.jpg') ?>" alt="Airline crew walking to the aircraft before departure" width="1920" height="800" loading="lazy" decoding="async">
+                <img src="<?= asset('img/sky-courses-cadet-pilot-program.webp') ?>" alt="Airline crew walking to the aircraft before departure" width="1920" height="800" loading="lazy" decoding="async">
               </div>
             </div>
             <div class="col-lg-6 order-lg-1">
@@ -124,7 +124,7 @@
           <div class="row g-0 align-items-stretch">
             <div class="col-lg-6">
               <div class="course-img">
-                <img src="<?= asset('img/sky-courses-flight-training-guidance.jpg') ?>" alt="Pilot in uniform at the airport before a training flight" width="1920" height="800" loading="lazy" decoding="async">
+                <img src="<?= asset('img/sky-courses-flight-training-guidance.webp') ?>" alt="Pilot in uniform at the airport before a training flight" width="1920" height="800" loading="lazy" decoding="async">
               </div>
             </div>
             <div class="col-lg-6">
@@ -152,7 +152,7 @@
           <div class="row g-0 align-items-stretch">
             <div class="col-lg-6 order-lg-2">
               <div class="course-img">
-                <img src="<?= asset('img/sky-courses-airline-prep.jpg') ?>" alt="Airline preparation briefing covering CRM and human factors" width="1920" height="800" loading="lazy" decoding="async">
+                <img src="<?= asset('img/sky-courses-airline-prep.webp') ?>" alt="Airline preparation briefing covering CRM and human factors" width="1920" height="800" loading="lazy" decoding="async">
               </div>
             </div>
             <div class="col-lg-6 order-lg-1">
@@ -180,7 +180,7 @@
           <div class="row g-0 align-items-stretch">
             <div class="col-lg-6">
               <div class="course-img">
-                <img src="<?= asset('img/sky-courses-type-rating.jpg') ?>" alt="Flight deck during type rating scenario training" width="1920" height="800" loading="lazy" decoding="async">
+                <img src="<?= asset('img/sky-courses-type-rating.webp') ?>" alt="Flight deck during type rating scenario training" width="1920" height="800" loading="lazy" decoding="async">
               </div>
             </div>
             <div class="col-lg-6">
@@ -208,7 +208,7 @@
           <div class="row g-0 align-items-stretch">
             <div class="col-lg-6 order-lg-2">
               <div class="course-img">
-                <img src="<?= asset('img/sky-courses-personality-enhancement.jpg') ?>" alt="Mentorship and communication development session for pilot cadets" width="1920" height="800" loading="lazy" decoding="async">
+                <img src="<?= asset('img/sky-courses-personality-enhancement.webp') ?>" alt="Mentorship and communication development session for pilot cadets" width="1920" height="800" loading="lazy" decoding="async">
               </div>
             </div>
             <div class="col-lg-6 order-lg-1">
@@ -252,7 +252,7 @@
       </div>
       <div class="col-lg-6">
         <div class="media-frame ratio-4x3">
-          <img src="<?= asset('img/sky-courses-cta-advisory.jpg') ?>" alt="Advisor helping a prospective cadet compare programme options"
+          <img src="<?= asset('img/sky-courses-cta-advisory.webp') ?>" alt="Advisor helping a prospective cadet compare programme options"
                width="900" height="675" loading="lazy" decoding="async">
         </div>
       </div>
