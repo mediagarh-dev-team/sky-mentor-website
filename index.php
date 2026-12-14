@@ -2072,7 +2072,7 @@ try {
 
           <figure class="gal-item gal-tall">
 
-            <img src="<?= asset('img/home-gallery-4.jpg') ?>" alt="Sky Mentors Academy reception desk" width="765" height="1020" loading="lazy" decoding="async">
+            <img src="<?= asset('img/home-gallery-4.webp') ?>" alt="Sky Mentors Academy reception desk" width="765" height="1020" loading="lazy" decoding="async">
 
             <figcaption><span class="gal-cat">Campus</span>Reception, Sky Mentors Academy</figcaption>
 
