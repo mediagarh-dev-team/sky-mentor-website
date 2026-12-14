@@ -1514,7 +1514,7 @@ try {
 
               <figure class="jframe" data-i="0">
 
-                <img src="<?= asset('img/sky-roadmap-01-ground-school-begins.jpg') ?>" alt="Step 1 of the pilot roadmap: Ground school begins" width="1920" height="800" loading="lazy" decoding="async">
+                <img src="<?= asset('img/sky-roadmap-01-ground-school-begins.webp') ?>" alt="Step 1 of the pilot roadmap: Ground school begins" width="1920" height="800" loading="lazy" decoding="async">
 
                 <figcaption><span class="jframe-n">Step 1</span>Ground school begins</figcaption>
 
@@ -1522,7 +1522,7 @@ try {
 
               <figure class="jframe" data-i="1">
 
-                <img src="<?= asset('img/sky-roadmap-02-dgca-record-opens.jpg') ?>" alt="Step 2 of the pilot roadmap: DGCA record opens" width="1920" height="800" loading="lazy" decoding="async">
+                <img src="<?= asset('img/sky-roadmap-02-dgca-record-opens.webp') ?>" alt="Step 2 of the pilot roadmap: DGCA record opens" width="1920" height="800" loading="lazy" decoding="async">
 
                 <figcaption><span class="jframe-n">Step 2</span>Your DGCA record opens</figcaption>
 
@@ -1530,7 +1530,7 @@ try {
 
               <figure class="jframe" data-i="2">
 
-                <img src="<?= asset('img/sky-roadmap-03-exam-registration.jpg') ?>" alt="Step 3 of the pilot roadmap: Exam registration" width="1920" height="800" loading="lazy" decoding="async">
+                <img src="<?= asset('img/sky-roadmap-03-exam-registration.webp') ?>" alt="Step 3 of the pilot roadmap: Exam registration" width="1920" height="800" loading="lazy" decoding="async">
 
                 <figcaption><span class="jframe-n">Step 3</span>Exam registration</figcaption>
 
@@ -1538,7 +1538,7 @@ try {
 
               <figure class="jframe" data-i="3">
 
-                <img src="<?= asset('img/sky-roadmap-04-medical-clearance.jpg') ?>" alt="Step 4 of the pilot roadmap: Medical clearance" width="1920" height="800" loading="lazy" decoding="async">
+                <img src="<?= asset('img/sky-roadmap-04-medical-clearance.webp') ?>" alt="Step 4 of the pilot roadmap: Medical clearance" width="1920" height="800" loading="lazy" decoding="async">
 
                 <figcaption><span class="jframe-n">Step 4</span>Medical clearance</figcaption>
 
