@@ -17,7 +17,7 @@
 <meta property="og:url" content="https://skymentorsacademy.com/sma-edge/">
 <meta property="og:image" content="https://skymentorsacademy.com/assets/img/7915.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="<?= asset('img/fevi-270x270.jpg') ?>" sizes="any">
+<link rel="icon" href="<?= asset('img/favicon.ico') ?>" sizes="any">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -131,7 +131,7 @@
       <div class="col-md-6 col-lg-4">
         <article class="pillar-card">
           <div class="pillar-img">
-            <img src="<?= asset('img/Strong-Conceptual.jpg') ?>" alt="Strong conceptual foundation over rote learning" width="555" height="410" loading="lazy" decoding="async">
+            <img src="<?= asset('img/Strong-Conceptual.webp') ?>" alt="Strong conceptual foundation over rote learning" width="555" height="410" loading="lazy" decoding="async">
           </div>
           <div class="pillar-body">
             <h3>Strong conceptual foundation over rote learning</h3>
@@ -144,7 +144,7 @@
       <div class="col-md-6 col-lg-4">
         <article class="pillar-card">
           <div class="pillar-img">
-            <img src="<?= asset('img/Integrated-Smart-Simulator-Training.jpg') ?>" alt="Integrated smart simulator training for pilot cadets" width="555" height="410" loading="lazy" decoding="async">
+            <img src="<?= asset('img/Integrated-Smart-Simulator-Training.webp') ?>" alt="Integrated smart simulator training for pilot cadets" width="555" height="410" loading="lazy" decoding="async">
           </div>
           <div class="pillar-body">
             <h3>Smart flight simulator training</h3>
@@ -157,7 +157,7 @@
       <div class="col-md-6 col-lg-4">
         <article class="pillar-card">
           <div class="pillar-img">
-            <img src="<?= asset('img/Personality-Enhancement.jpg') ?>" alt="Personality enhancement programme for aspiring pilots" width="555" height="410" loading="lazy" decoding="async">
+            <img src="<?= asset('img/Personality-Enhancement.webp') ?>" alt="Personality enhancement programme for aspiring pilots" width="555" height="410" loading="lazy" decoding="async">
           </div>
           <div class="pillar-body">
             <h3>Personality enhancement and airline preparation</h3>
@@ -170,7 +170,7 @@
       <div class="col-md-6 col-lg-4">
         <article class="pillar-card">
           <div class="pillar-img">
-            <img src="<?= asset('img/Exam-Oriented-Structure.jpg') ?>" alt="Exam-oriented structure of DGCA ground classes" width="555" height="410" loading="lazy" decoding="async">
+            <img src="<?= asset('img/Exam-Oriented-Structure.webp') ?>" alt="Exam-oriented structure of DGCA ground classes" width="555" height="410" loading="lazy" decoding="async">
           </div>
           <div class="pillar-body">
             <h3>Exam-oriented structure</h3>
@@ -183,7 +183,7 @@
       <div class="col-md-6 col-lg-4">
         <article class="pillar-card">
           <div class="pillar-img">
-            <img src="<?= asset('img/Safety-First-Mindset.jpg') ?>" alt="Safety-first mindset" width="555" height="410" loading="lazy" decoding="async">
+            <img src="<?= asset('img/Safety-First-Mindset.webp') ?>" alt="Safety-first mindset" width="555" height="410" loading="lazy" decoding="async">
           </div>
           <div class="pillar-body">
             <h3>Safety-first mindset</h3>
@@ -196,7 +196,7 @@
       <div class="col-md-6 col-lg-4">
         <article class="pillar-card">
           <div class="pillar-img">
-            <img src="<?= asset('img/Community-Interaction-Mentorship.jpg') ?>" alt="Community interaction and mentorship" width="555" height="410" loading="lazy" decoding="async">
+            <img src="<?= asset('img/Community-Interaction-Mentorship.webp') ?>" alt="Community interaction and mentorship" width="555" height="410" loading="lazy" decoding="async">
           </div>
           <div class="pillar-body">
             <h3>Community interaction and mentorship</h3>
@@ -209,7 +209,7 @@
       <div class="col-md-6 col-lg-4">
         <article class="pillar-card">
           <div class="pillar-img">
-            <img src="<?= asset('img/Train-the-Trainer-2.jpg') ?>" alt="Train the trainer" width="555" height="410" loading="lazy" decoding="async">
+            <img src="<?= asset('img/Train-the-Trainer-2.webp') ?>" alt="Train the trainer" width="555" height="410" loading="lazy" decoding="async">
           </div>
           <div class="pillar-body">
             <h3>Train the trainer</h3>
