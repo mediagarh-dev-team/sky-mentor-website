@@ -15,7 +15,7 @@
 <meta property="og:title" content="DGCA Ground Training & Pilot Courses in India | Sky Mentors Academy">
 <meta property="og:description" content="Explore DGCA ground training, cadet pilot preparation, CPL flight training guidance, airline selection prep and type rating support at Sky Mentors Academy.">
 <meta property="og:url" content="https://skymentorsacademy.com/courses-we-offer/">
-<meta property="og:image" content="https://skymentorsacademy.com/assets/img/7915.jpg">
+<meta property="og:image" content="https://skymentorsacademy.com/assets/img/7915.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="<?= asset('img/favicon.ico') ?>" sizes="any">
 <link rel="preconnect" href="https://fonts.googleapis.com">

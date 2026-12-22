@@ -45,7 +45,7 @@ $posts = array_values($rows);
 <meta property="og:title" content="Pilot Training Blog | DGCA, CPL & Aviation Career Guides | Sky Mentors Academy">
 <meta property="og:description" content="Practical guides on becoming a pilot in India: the DGCA process, ground school subjects, training costs, medicals, cadet selection and aviation career prospects.">
 <meta property="og:url" content="https://skymentorsacademy.com/blog/">
-<meta property="og:image" content="https://skymentorsacademy.com/assets/img/7915.jpg">
+<meta property="og:image" content="https://skymentorsacademy.com/assets/img/7915.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="<?= asset('img/fevi-270x270.jpg') ?>" sizes="any">
 <link rel="preconnect" href="https://fonts.googleapis.com">

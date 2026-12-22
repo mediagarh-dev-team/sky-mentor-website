@@ -15,9 +15,9 @@
 <meta property="og:title" content="Experience a Live DGCA Ground School Session | Sky Mentors Academy">
 <meta property="og:description" content="Join a live 60 minute mentor-led DGCA ground school orientation session for just 99 rupees. See the teaching methodology, ask questions and understand the pilot training journey.">
 <meta property="og:url" content="https://skymentorsacademy.com/experience-a-live-dgca-ground-school-session/">
-<meta property="og:image" content="https://skymentorsacademy.com/assets/img/7915.jpg">
+<meta property="og:image" content="https://skymentorsacademy.com/assets/img/7915.webp">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="<?= asset('img/fevi-270x270.jpg') ?>" sizes="any">
+<link rel="icon" href="<?= asset('img/favicon.ico') ?>" sizes="any">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -117,7 +117,7 @@
     <div class="row g-5 align-items-center">
       <div class="col-lg-6">
         <div class="media-frame ratio-4x3">
-          <img src="<?= asset('img/sky-live-session-who-should-attend.jpg') ?>"
+          <img src="<?= asset('img/sky-live-session-who-should-attend.webp') ?>"
                alt="Instructor presenting a hybrid live DGCA ground school session"
                width="1920" height="800" loading="lazy" decoding="async">
         </div>
@@ -148,7 +148,7 @@
         <p class="mb-4">Your journey from aspirations to airlines starts with a single decision.
         Pay &#8377;99, upload your payment screenshot and confirm your seat today.</p>
         <div class="qr-box">
-          <img src="<?= asset('img/payment-qr.jpg') ?>" alt="UPI payment QR code for the 99 rupee session fee"
+          <img src="<?= asset('img/payment-qr.webp') ?>" alt="UPI payment QR code for the 99 rupee session fee"
                width="858" height="854" loading="lazy" decoding="async">
           <p class="mt-2 mb-0" style="font-size:.82rem;color:#5b6478">Scan to pay &#8377;99</p>
         </div>

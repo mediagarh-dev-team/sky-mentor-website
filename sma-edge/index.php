@@ -15,7 +15,7 @@
 <meta property="og:title" content="SMA Edge | Airline Preparation & Pilot Development | Sky Mentors Academy">
 <meta property="og:description" content="The SMA Edge: airline preparation with simulator exposure, interview readiness, communication skills and professional pilot development at Sky Mentors Academy.">
 <meta property="og:url" content="https://skymentorsacademy.com/sma-edge/">
-<meta property="og:image" content="https://skymentorsacademy.com/assets/img/7915.jpg">
+<meta property="og:image" content="https://skymentorsacademy.com/assets/img/7915.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="<?= asset('img/favicon.ico') ?>" sizes="any">
 <link rel="preconnect" href="https://fonts.googleapis.com">

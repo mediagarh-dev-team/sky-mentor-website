@@ -17,7 +17,7 @@
 <meta property="og:url" content="https://skymentorsacademy.com/cadet-pilot-program-jaipur/">
 <meta property="og:image" content="https://skymentorsacademy.com/assets/img/7841.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="<?= asset('img/fevi-270x270.jpg') ?>" sizes="any">
+<link rel="icon" href="<?= asset('img/favicon.ico') ?>" sizes="any">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -138,7 +138,7 @@
     <div class="row g-5 align-items-center">
       <div class="col-lg-6">
         <div class="media-frame ratio-4x3" style="aspect-ratio:16/10">
-          <img src="<?= asset('img/sky-hero-cadet-pilot-program-jaipur.jpg') ?>" alt="Cadets practicing a mock group discussion for airline selection" width="1920" height="800" fetchpriority="high" decoding="async">
+          <img src="<?= asset('img/sky-hero-cadet-pilot-program-jaipur.webp') ?>" alt="Cadets practicing a mock group discussion for airline selection" width="1920" height="800" fetchpriority="high" decoding="async">
         </div>
       </div>
       <div class="col-lg-6">

@@ -37,7 +37,7 @@ $authorPosts = $stmt->fetchAll();
 <meta property="og:url" content="https://skymentorsacademy.com/author/siddharth-sharma/">
 <meta property="og:image" content="https://skymentorsacademy.com/assets/img/mentor-siddharth.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="<?= asset('img/fevi-270x270.jpg') ?>" sizes="any">
+<link rel="icon" href="<?= asset('img/favicon.ico') ?>" sizes="any">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -196,7 +196,7 @@ $authorPosts = $stmt->fetchAll();
       <div class="col-md-6 col-lg-4">
         <article class="post-card">
           <a href="<?= url('/blog/' . e($p['slug']) . '/') ?>" class="post-thumb" aria-hidden="true" tabindex="-1">
-            <img src="<?= e(asset((string) ($p['hero_image'] ?: 'img/7915.jpg'))) ?>"
+            <img src="<?= e(asset((string) ($p['hero_image'] ?: 'img/7915.webp'))) ?>"
                  alt="<?= e((string) $p['hero_alt']) ?>"
                  width="1920" height="800" loading="lazy" decoding="async">
           </a>

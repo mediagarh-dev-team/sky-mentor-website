@@ -15,7 +15,7 @@
 <meta property="og:title" content="Career As a Pilot in India | Salary, Cost & Scope | Sky Mentors Academy">
 <meta property="og:description" content="Why a career as a pilot stands out: compare time to start earning, education cost and ten year earnings against other professions, plus the real benefits of flying commercially.">
 <meta property="og:url" content="https://skymentorsacademy.com/career-as-a-pilot/">
-<meta property="og:image" content="https://skymentorsacademy.com/assets/img/7915.jpg">
+<meta property="og:image" content="https://skymentorsacademy.com/assets/img/7915.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="<?= asset('img/favicon.ico') ?>" sizes="any">
 <link rel="preconnect" href="https://fonts.googleapis.com">

@@ -15,7 +15,7 @@
 <meta property="og:title" content="About Sky Mentors Academy | Mentor-Led Aviation Ground School in India">
 <meta property="og:description" content="Learn about Sky Mentors Academy, a mentor-led aviation ground school in Jaipur helping aspiring pilots prepare for DGCA exams, CPL and airline cadet careers.">
 <meta property="og:url" content="https://skymentorsacademy.com/about-us/">
-<meta property="og:image" content="https://skymentorsacademy.com/assets/img/7915.jpg">
+<meta property="og:image" content="https://skymentorsacademy.com/assets/img/7915.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="<?= asset('img/fevi-270x270.jpg') ?>" sizes="any">
 <link rel="preconnect" href="https://fonts.googleapis.com">

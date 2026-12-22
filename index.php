@@ -84,7 +84,7 @@ try {
 
   <meta property="og:url" content="https://skymentorsacademy.com/">
 
-  <meta property="og:image" content="https://skymentorsacademy.com/assets/img/7915.jpg">
+  <meta property="og:image" content="https://skymentorsacademy.com/assets/img/7915.webp">
 
   <meta name="twitter:card" content="summary_large_image">
 
@@ -110,7 +110,7 @@ try {
 
 
 
-  <link rel="preload" as="image" href="<?= asset('img/7915.jpg') ?>" fetchpriority="high">
+  <link rel="preload" as="image" href="<?= asset('img/7915.webp') ?>" fetchpriority="high">
 
 
 
@@ -1546,7 +1546,7 @@ try {
 
               <figure class="jframe" data-i="4">
 
-                <img src="<?= asset('img/book-step-5.webp') ?>" alt="" width="1920" height="800" loading="lazy" decoding="async">
+                <img src="<?= asset('img/book-step-5.webp') ?>" alt="Sky Mentors Academy aviation training books and pilot study materials" width="1920" height="800" loading="lazy" decoding="async">
 
                 <figcaption><span class="jframe-n">Step 5</span>Six subjects, one foundation</figcaption>
 
@@ -2138,7 +2138,7 @@ try {
 
                   <a href="<?= url('/blog/' . e($p['slug']) . '/') ?>" class="post-thumb" aria-hidden="true" tabindex="-1">
 
-                    <img src="<?= e(asset((string) ($p['hero_image'] ?: 'img/7915.jpg'))) ?>"
+                    <img src="<?= e(asset((string) ($p['hero_image'] ?: 'img/7915.webp'))) ?>"
 
                       alt="<?= e((string) $p['hero_alt']) ?>"
 
